@@ -1,0 +1,39 @@
+
+.img1 {
+    background: rgb(134, 134, 134);
+    border: solid white 1px;
+    border-radius: 20px;
+    color: aliceblue;
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.6);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.img1:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.8);
+}
+
+.img2 {
+    border-radius: 20px;
+    object-fit: fill;
+}
+
+.mmm {
+    display: flex;
+    justify-content: center;
+}
+
+.ccc {
+    background: rgba(0, 0, 0, 0.937);
+    border:none;
+    font-weight: bold;
+    box-shadow: 0 10px 30px rgba(67, 67, 67, 0.6);
+
+}
+
+:hover.ccc {
+    background: rgb(255, 255, 255);
+    color: black;
+    font-weight: bold;
+    border: solid black 1px;
+}

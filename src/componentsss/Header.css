@@ -1,0 +1,82 @@
+.bg_color {
+    background-color: black;
+}
+
+.navbar-toggler-icon {
+    background-color: blue;
+    border-radius: 5px;
+}
+
+.bg_color .text_color {
+    color: white;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.bg_color .text_color:hover {
+    color: greenyellow;
+}
+
+.bg_color .text_coloor {
+    color: white;
+    border-radius: 10px;
+
+}
+
+
+.bg_color .text_coloor:hover {
+    color: greenyellow;
+}
+
+.d1 #basic-nav-dropdown {
+    color: white;
+}
+
+.d1 .dropdown-menu {
+    font-weight: bolder;
+    border-radius: 10px;
+    background: black;
+    --bs-dropdown-link-color: white;
+    --bs-dropdown-link-hover-bg:none;
+}
+
+.d1:hover {
+    color: greenyellow;
+}
+
+.text_coloor .nav-link {
+    color: red;
+
+}
+
+#basic-nav-dropdown {
+    color: white;
+}
+
+.span1 {
+    background-color: white;
+    color: black;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    font-weight: bold;
+    width: 15px;
+    height: 15px;
+    position: absolute;
+    right: 0%;
+    top: 0%;
+}
+.ggg :hover{
+    color: greenyellow;
+}
+.icon {
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.icon:hover {
+  color: #00a8e1;
+}
